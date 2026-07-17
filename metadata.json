@@ -1,0 +1,6 @@
+{
+  "name": "Abarrotes Plus",
+  "description": "Aplicación para el control de inventario, ventas, compras, gastos y proveedores de una tienda de abarrotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
